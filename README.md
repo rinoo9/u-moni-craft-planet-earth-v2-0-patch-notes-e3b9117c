@@ -6,5 +6,5 @@
 
 A make.fun bounty entry: one line in the voice of a software changelog
 for Planet Earth v2.0. Running `main.py` writes the patch note to
-`/output/entry.txt` — Mondays, deprecated, but removal delayed forever
-because everybody depends on them.
+`/output/entry.txt` — the rain scheduler no longer targets days with
+outdoor plans.
