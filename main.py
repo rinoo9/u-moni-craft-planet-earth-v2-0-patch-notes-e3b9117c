@@ -8,9 +8,9 @@ nothing outside this repository.
 
 import os
 
-# Deprecation notice, filed against Mondays themselves: nobody likes
-# them, everybody depends on them, so removal is delayed forever.
-ENTRY = "Deprecated: Mondays. Removal delayed indefinitely due to user dependency."
+# Bug fix: the rain scheduler was targeting days with outdoor plans.
+# The fix ships in v2.0 — rain is now random again, as nature intended.
+ENTRY = "Fixed: rain no longer schedules itself around your outdoor plans."
 
 
 def main() -> None:
