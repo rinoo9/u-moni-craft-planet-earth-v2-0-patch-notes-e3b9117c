@@ -8,9 +8,9 @@ nothing outside this repository.
 
 import os
 
-# Bug fix: the rain scheduler was targeting days with outdoor plans.
-# The fix ships in v2.0 — rain is now random again, as nature intended.
-ENTRY = "Fixed: rain no longer schedules itself around your outdoor plans."
+# Bug fix: Wi-Fi only worked in rooms nobody sits in.
+# The fix ships in v2.0 — coverage now follows the chair, not the floor plan.
+ENTRY = "Fixed: Wi-Fi now works in the one room you actually sit in."
 
 
 def main() -> None:
