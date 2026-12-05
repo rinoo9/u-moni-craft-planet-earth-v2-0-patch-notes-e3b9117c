@@ -8,9 +8,9 @@ nothing outside this repository.
 
 import os
 
-# Bug fix: Wi-Fi only worked in rooms nobody sits in.
-# The fix ships in v2.0 — coverage now follows the chair, not the floor plan.
-ENTRY = "Fixed: Wi-Fi now works in the one room you actually sit in."
+# Bug fix: the dryer was eating exactly one sock per load.
+# The fix ships in v2.0 — socks now return in pairs, as nature intended.
+ENTRY = "Fixed: the dryer no longer eats exactly one sock."
 
 
 def main() -> None:
